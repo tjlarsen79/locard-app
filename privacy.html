@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locard — Privacy Policy / Personvernerklæring</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: #f4f6f9;
+            color: #1a1a2e;
+            line-height: 1.7;
+        }
+        header {
+            background: #1A3A5C;
+            color: #fff;
+            padding: 40px 24px 32px;
+            text-align: center;
+        }
+        header h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.5px; }
+        header p { margin-top: 8px; opacity: 0.8; font-size: 0.95rem; }
+        .lang-switch {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 20px;
+        }
+        .lang-switch button {
+            background: rgba(255,255,255,0.15);
+            border: 1px solid rgba(255,255,255,0.4);
+            color: #fff;
+            padding: 6px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: background 0.2s;
+        }
+        .lang-switch button.active,
+        .lang-switch button:hover { background: rgba(255,255,255,0.35); }
+        main {
+            max-width: 760px;
+            margin: 40px auto;
+            padding: 0 24px 60px;
+        }
+        .lang-section { display: none; }
+        .lang-section.visible { display: block; }
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 28px 32px;
+            margin-bottom: 20px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+        }
+        h2 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #1A3A5C;
+            margin-bottom: 12px;
+        }
+        p { margin-bottom: 10px; color: #333; }
+        p:last-child { margin-bottom: 0; }
+        ul { padding-left: 20px; margin-bottom: 10px; }
+        li { margin-bottom: 6px; color: #333; }
+        .highlight {
+            background: #e8f0f8;
+            border-left: 4px solid #1A3A5C;
+            border-radius: 0 8px 8px 0;
+            padding: 14px 18px;
+            margin: 16px 0;
+            font-weight: 500;
+            color: #1A3A5C;
+        }
+        .updated {
+            font-size: 0.82rem;
+            color: #888;
+            text-align: center;
+            margin-bottom: 28px;
+        }
+        footer {
+            text-align: center;
+            padding: 24px;
+            font-size: 0.82rem;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Locard</h1>
+    <p>Privacy Policy / Personvernerklæring</p>
+    <div class="lang-switch">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-no" onclick="setLang('no')">Norsk</button>
+    </div>
+</header>
+
+<main>
+
+    <!-- ==================== ENGLISH ==================== -->
+    <div id="lang-en" class="lang-section visible">
+
+        <p class="updated">Last updated: April 2026</p>
+
+        <div class="card">
+            <h2>Summary</h2>
+            <div class="highlight">
+                Locard does not collect, transmit, or share any personal data.
+                All information stays on your device at all times.
+            </div>
+            <p>
+                Locard is a professional chain of custody tool for digital investigators.
+                It is designed to work entirely offline. No data ever leaves your device
+                unless you explicitly export a backup yourself.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>What data does the app store?</h2>
+            <p>All data is stored locally in the app's private storage on your device:</p>
+            <ul>
+                <li>Case information (case number, title, investigator name, notes)</li>
+                <li>Evidence records (descriptions, serial numbers, locations, condition)</li>
+                <li>Chain of custody events (actions, timestamps, names, signatures)</li>
+                <li>Evidence photos (stored in the app's private folder)</li>
+                <li>SHA-256 integrity hashes of photos</li>
+                <li>A PIN code (stored securely in the app's private preferences)</li>
+                <li>Your biometric unlock preference (enabled/disabled — the app never accesses biometric data itself)</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Internet &amp; third-party services</h2>
+            <p>
+                Locard requires <strong>no internet connection</strong> and does not communicate
+                with any server, analytics service, or third party.
+            </p>
+            <p>
+                No advertising SDKs, tracking libraries, or crash reporting tools are included.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Biometrics</h2>
+            <p>
+                If you enable biometric unlock, authentication is handled entirely by the
+                Android operating system (BiometricPrompt API). Locard never receives,
+                stores, or processes your fingerprint or facial data.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Backups</h2>
+            <p>
+                Locard can create a local backup file (.locard) containing your cases,
+                evidence, and photos. This file is created on your device and shared
+                only if <em>you</em> choose to share it (e.g. via email or cloud storage).
+                Locard has no involvement in where you send or store this file.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Camera &amp; storage permissions</h2>
+            <p>
+                The app requests camera access solely to photograph evidence items and to
+                scan QR codes. Photos are saved only to the app's private storage — they
+                are not added to the device gallery.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Data deletion</h2>
+            <p>
+                All data is stored exclusively on your device. You can delete individual
+                cases or pieces of evidence within the app. Uninstalling the app removes
+                all data permanently.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Children</h2>
+            <p>
+                Locard is a professional tool intended for use by trained investigators
+                and forensic professionals. It is not directed at children under 16.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Changes to this policy</h2>
+            <p>
+                If this policy is updated, the new version will be published at this URL
+                with a revised "last updated" date.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Contact</h2>
+            <p>
+                Questions about this privacy policy can be sent to:
+                <br><a href="mailto:tjlarsen79@gmail.com">tjlarsen79@gmail.com</a>
+            </p>
+        </div>
+
+    </div>
+
+    <!-- ==================== NORWEGIAN ==================== -->
+    <div id="lang-no" class="lang-section">
+
+        <p class="updated">Sist oppdatert: april 2026</p>
+
+        <div class="card">
+            <h2>Oppsummering</h2>
+            <div class="highlight">
+                Locard samler ikke inn, overfører eller deler personopplysninger.
+                All informasjon forblir på enheten din til enhver tid.
+            </div>
+            <p>
+                Locard er et profesjonelt chain of custody-verktøy for digitale etterforskere.
+                Appen er designet for å fungere helt uten internett. Ingen data forlater
+                enheten din med mindre du selv eksporterer en sikkerhetskopi.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Hvilke data lagrer appen?</h2>
+            <p>All data lagres lokalt i appens private lagring på enheten din:</p>
+            <ul>
+                <li>Saksinformasjon (saksnummer, tittel, etterforskernavn, notater)</li>
+                <li>Bevisregistreringer (beskrivelser, serienummer, steder, tilstand)</li>
+                <li>Chain of custody-hendelser (handlinger, tidsstempler, navn, signaturer)</li>
+                <li>Bilder av bevis (lagret i appens private mappe)</li>
+                <li>SHA-256-integritetshash for bilder</li>
+                <li>PIN-kode (lagret sikkert i appens private innstillinger)</li>
+                <li>Din preferanse for biometrisk opplåsning (på/av — appen har aldri tilgang til biometriske data)</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Internett og tredjepartstjenester</h2>
+            <p>
+                Locard krever <strong>ingen internettforbindelse</strong> og kommuniserer ikke
+                med noen server, analysetjeneste eller tredjepart.
+            </p>
+            <p>
+                Appen inneholder ingen reklame-SDK-er, sporingskode eller krasj-rapporteringsverktøy.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Biometri</h2>
+            <p>
+                Dersom du aktiverer biometrisk opplåsning, håndteres autentiseringen
+                utelukkende av Android-operativsystemet (BiometricPrompt API). Locard
+                mottar, lagrer eller behandler aldri ditt fingeravtrykk eller ansiktsdata.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Sikkerhetskopi</h2>
+            <p>
+                Locard kan opprette en lokal sikkerhetskopifil (.locard) som inneholder
+                saker, bevis og bilder. Filen opprettes på enheten din og deles kun
+                dersom <em>du</em> velger å dele den (f.eks. via e-post eller skylagring).
+                Locard har ingen rolle i hvor du sender eller lagrer denne filen.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Kamera- og lagringstillatelser</h2>
+            <p>
+                Appen ber om kameratilgang utelukkende for å fotografere bevisgjenstander
+                og skanne QR-koder. Bilder lagres kun i appens private lagring — de
+                legges ikke til i enhetens bildegalleri.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Sletting av data</h2>
+            <p>
+                All data lagres utelukkende på enheten din. Du kan slette enkeltsakereller
+                bevis i appen. Avinstallering av appen fjerner alle data permanent.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Barn</h2>
+            <p>
+                Locard er et profesjonelt verktøy beregnet for opplærte etterforskere og
+                digital forensics-fagfolk. Appen er ikke rettet mot barn under 16 år.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Endringer i denne erklæringen</h2>
+            <p>
+                Dersom erklæringen oppdateres, publiseres den nye versjonen på denne URL-en
+                med revidert "sist oppdatert"-dato.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Kontakt</h2>
+            <p>
+                Spørsmål om denne personvernerklæringen kan sendes til:
+                <br><a href="mailto:tjlarsen79@gmail.com">tjlarsen79@gmail.com</a>
+            </p>
+        </div>
+
+    </div>
+
+</main>
+
+<footer>Locard &copy; 2026 — Every contact leaves a trace.</footer>
+
+<script>
+    function setLang(lang) {
+        document.getElementById('lang-en').classList.toggle('visible', lang === 'en');
+        document.getElementById('lang-no').classList.toggle('visible', lang === 'no');
+        document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+        document.getElementById('btn-no').classList.toggle('active', lang === 'no');
+    }
+</script>
+
+</body>
+</html>
